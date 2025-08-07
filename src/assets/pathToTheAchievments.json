@@ -1,0 +1,404 @@
+{
+  "achievements": [
+    {
+      "id": "achv_001",
+      "title": "Explorer of the Unknown",
+      "description": "Visit 10 unique locations on the map.",
+      "condition": "Locations visited: 0/10",
+      "unlocked": false,
+      "reward": "Explorer Badge"
+    },
+    {
+      "id": "achv_002",
+      "title": "Master of the Crown",
+      "description": "Complete all tasks in the Path to the Crown.",
+      "condition": "Tasks completed: 0/5",
+      "unlocked": false,
+      "reward": "Golden Crown Emblem"
+    },
+    {
+      "id": "achv_003",
+      "title": "Speed Runner",
+      "description": "Finish a challenge in under 5 minutes.",
+      "condition": "Fastest time: Not set",
+      "unlocked": false,
+      "reward": "Speed Runner Trophy"
+    },
+    {
+      "id": "achv_004",
+      "title": "Collector of Secrets",
+      "description": "Find 20 hidden items across the map.",
+      "condition": "Items found: 0/20",
+      "unlocked": false,
+      "reward": "Secret Collector Medal"
+    },
+    {
+      "id": "achv_005",
+      "title": "Path to Glory",
+      "description": "Achieve 100% completion in the game.",
+      "condition": "Completion: 0%",
+      "unlocked": false,
+      "reward": "Glory Seal"
+    },
+    {
+      "id": "achv_006",
+      "title": "Night Owl",
+      "description": "Play the game for 3 hours between 12 AM and 6 AM.",
+      "condition": "Hours played: 0/3",
+      "unlocked": false,
+      "reward": "Night Owl Badge"
+    },
+    {
+      "id": "achv_007",
+      "title": "Social Butterfly",
+      "description": "Invite 5 friends to join the game.",
+      "condition": "Friends invited: 0/5",
+      "unlocked": false,
+      "reward": "Social Butterfly Ribbon"
+    },
+    {
+      "id": "achv_008",
+      "title": "Strategist",
+      "description": "Win 10 strategic challenges.",
+      "condition": "Challenges won: 0/10",
+      "unlocked": false,
+      "reward": "Strategist Plaque"
+    },
+    {
+      "id": "achv_009",
+      "title": "Marathoner",
+      "description": "Walk 50 kilometers in the game.",
+      "condition": "Distance walked: 0/50 km",
+      "unlocked": false,
+      "reward": "Marathoner Medal"
+    },
+    {
+      "id": "achv_010",
+      "title": "Puzzle Master",
+      "description": "Solve 15 puzzles in the game.",
+      "condition": "Puzzles solved: 0/15",
+      "unlocked": false,
+      "reward": "Puzzle Master Trophy"
+    },
+    {
+      "id": "achv_011",
+      "title": "Treasure Hunter",
+      "description": "Discover 5 hidden treasures.",
+      "condition": "Treasures found: 0/5",
+      "unlocked": false,
+      "reward": "Treasure Hunter Badge"
+    },
+    {
+      "id": "achv_012",
+      "title": "Crown Defender",
+      "description": "Defend the crown 3 times in multiplayer mode.",
+      "condition": "Defenses completed: 0/3",
+      "unlocked": false,
+      "reward": "Defender Shield"
+    },
+    {
+      "id": "achv_013",
+      "title": "Path Builder",
+      "description": "Create 5 custom paths for other players.",
+      "condition": "Paths created: 0/5",
+      "unlocked": false,
+      "reward": "Path Builder Emblem"
+    },
+    {
+      "id": "achv_014",
+      "title": "Crown Historian",
+      "description": "Read all lore entries in the game.",
+      "condition": "Lore entries read: 0/50",
+      "unlocked": false,
+      "reward": "Historian Scroll"
+    },
+    {
+      "id": "achv_015",
+      "title": "Team Player",
+      "description": "Win 10 team-based challenges.",
+      "condition": "Team wins: 0/10",
+      "unlocked": false,
+      "reward": "Team Player Ribbon"
+    },
+    {
+      "id": "achv_016",
+      "title": "Crown Conqueror",
+      "description": "Capture the crown in multiplayer mode 5 times.",
+      "condition": "Crowns captured: 0/5",
+      "unlocked": false,
+      "reward": "Conqueror Trophy"
+    },
+    {
+      "id": "achv_017",
+      "title": "Silent Walker",
+      "description": "Complete a stealth mission without being detected.",
+      "condition": "Missions completed: 0/1",
+      "unlocked": false,
+      "reward": "Silent Walker Badge"
+    },
+    {
+      "id": "achv_018",
+      "title": "Crown Innovator",
+      "description": "Submit 3 unique ideas for game improvements.",
+      "condition": "Ideas submitted: 0/3",
+      "unlocked": false,
+      "reward": "Innovator Medal"
+    },
+    {
+      "id": "achv_019",
+      "title": "Crown Challenger",
+      "description": "Complete 20 daily challenges.",
+      "condition": "Challenges completed: 0/20",
+      "unlocked": false,
+      "reward": "Challenger Ribbon"
+    },
+    {
+      "id": "achv_020",
+      "title": "Crown Visionary",
+      "description": "Unlock all achievements in the game.",
+      "condition": "Achievements unlocked: 0/20",
+      "unlocked": false,
+      "reward": "Visionary Crown"
+    },
+    {
+      "id": "achv_021",
+      "title": "Path Explorer",
+      "description": "Discover 10 secret paths.",
+      "condition": "Paths discovered: 0/10",
+      "unlocked": false,
+      "reward": "Explorer Compass"
+    },
+    {
+      "id": "achv_022",
+      "title": "Crown Strategist",
+      "description": "Win 5 matches using advanced strategies.",
+      "condition": "Matches won: 0/5",
+      "unlocked": false,
+      "reward": "Strategist Badge"
+    },
+    {
+      "id": "achv_023",
+      "title": "Crown Adventurer",
+      "description": "Complete 3 adventure quests.",
+      "condition": "Quests completed: 0/3",
+      "unlocked": false,
+      "reward": "Adventurer Medal"
+    },
+    {
+      "id": "achv_024",
+      "title": "Crown Protector",
+      "description": "Protect the crown from being stolen 5 times.",
+      "condition": "Protections completed: 0/5",
+      "unlocked": false,
+      "reward": "Protector Shield"
+    },
+    {
+      "id": "achv_025",
+      "title": "Crown Innovator",
+      "description": "Create a unique crown design.",
+      "condition": "Designs created: 0/1",
+      "unlocked": false,
+      "reward": "Innovator Emblem"
+    },
+    {
+      "id": "achv_026",
+      "title": "Crown Explorer",
+      "description": "Travel to all regions of the map.",
+      "condition": "Regions visited: 0/8",
+      "unlocked": false,
+      "reward": "Explorer's Compass"
+    },
+    {
+      "id": "achv_027",
+      "title": "Crown Artisan",
+      "description": "Craft 10 unique items.",
+      "condition": "Items crafted: 0/10",
+      "unlocked": false,
+      "reward": "Artisan's Badge"
+    },
+    {
+      "id": "achv_028",
+      "title": "Crown Diplomat",
+      "description": "Form alliances with 3 other players.",
+      "condition": "Alliances formed: 0/3",
+      "unlocked": false,
+      "reward": "Diplomat's Seal"
+    },
+    {
+      "id": "achv_029",
+      "title": "Crown Survivor",
+      "description": "Survive 5 consecutive battles without losing.",
+      "condition": "Battles survived: 0/5",
+      "unlocked": false,
+      "reward": "Survivor's Medal"
+    },
+    {
+      "id": "achv_030",
+      "title": "Crown Innovator",
+      "description": "Submit 5 creative ideas for game features.",
+      "condition": "Ideas submitted: 0/5",
+      "unlocked": false,
+      "reward": "Innovator's Emblem"
+    },
+    {
+      "id": "achv_031",
+      "title": "Crown Strategist",
+      "description": "Win 10 matches using advanced strategies.",
+      "condition": "Matches won: 0/10",
+      "unlocked": false,
+      "reward": "Strategist's Trophy"
+    },
+    {
+      "id": "achv_032",
+      "title": "Crown Adventurer",
+      "description": "Complete 5 adventure quests.",
+      "condition": "Quests completed: 0/5",
+      "unlocked": false,
+      "reward": "Adventurer's Medal"
+    },
+    {
+      "id": "achv_033",
+      "title": "Crown Protector",
+      "description": "Protect the crown from being stolen 10 times.",
+      "condition": "Protections completed: 0/10",
+      "unlocked": false,
+      "reward": "Protector's Shield"
+    },
+    {
+      "id": "achv_034",
+      "title": "Crown Innovator",
+      "description": "Design a unique crown for the game.",
+      "condition": "Designs created: 0/1",
+      "unlocked": false,
+      "reward": "Innovator's Badge"
+    },
+    {
+      "id": "achv_035",
+      "title": "Crown Visionary",
+      "description": "Unlock all achievements in the game.",
+      "condition": "Achievements unlocked: 0/35",
+      "unlocked": false,
+      "reward": "Visionary's Crown"
+    },
+    {
+      "id": "achv_036",
+      "title": "Crown Explorer",
+      "description": "Discover 15 secret locations.",
+      "condition": "Locations discovered: 0/15",
+      "unlocked": false,
+      "reward": "Explorer's Compass"
+    },
+    {
+      "id": "achv_037",
+      "title": "Crown Builder",
+      "description": "Construct 3 unique structures.",
+      "condition": "Structures built: 0/3",
+      "unlocked": false,
+      "reward": "Builder's Plaque"
+    },
+    {
+      "id": "achv_038",
+      "title": "Crown Defender",
+      "description": "Defend the crown 10 times in multiplayer mode.",
+      "condition": "Defenses completed: 0/10",
+      "unlocked": false,
+      "reward": "Defender's Shield"
+    },
+    {
+      "id": "achv_039",
+      "title": "Crown Innovator",
+      "description": "Submit 10 creative ideas for game features.",
+      "condition": "Ideas submitted: 0/10",
+      "unlocked": false,
+      "reward": "Innovator's Emblem"
+    },
+    {
+      "id": "achv_040",
+      "title": "Crown Strategist",
+      "description": "Win 15 matches using advanced strategies.",
+      "condition": "Matches won: 0/15",
+      "unlocked": false,
+      "reward": "Strategist's Trophy"
+    },
+    {
+      "id": "achv_041",
+      "title": "Crown Adventurer",
+      "description": "Complete 10 adventure quests.",
+      "condition": "Quests completed: 0/10",
+      "unlocked": false,
+      "reward": "Adventurer's Medal"
+    },
+    {
+      "id": "achv_042",
+      "title": "Crown Protector",
+      "description": "Protect the crown from being stolen 15 times.",
+      "condition": "Protections completed: 0/15",
+      "unlocked": false,
+      "reward": "Protector's Shield"
+    },
+    {
+      "id": "achv_043",
+      "title": "Crown Innovator",
+      "description": "Design 5 unique crowns for the game.",
+      "condition": "Designs created: 0/5",
+      "unlocked": false,
+      "reward": "Innovator's Badge"
+    },
+    {
+      "id": "achv_044",
+      "title": "Crown Visionary",
+      "description": "Unlock all achievements in the game.",
+      "condition": "Achievements unlocked: 0/44",
+      "unlocked": false,
+      "reward": "Visionary's Crown"
+    },
+    {
+      "id": "achv_045",
+      "title": "Crown Explorer",
+      "description": "Discover 20 secret locations.",
+      "condition": "Locations discovered: 0/20",
+      "unlocked": false,
+      "reward": "Explorer's Compass"
+    },
+    {
+      "id": "achv_046",
+      "title": "Crown Builder",
+      "description": "Construct 5 unique structures.",
+      "condition": "Structures built: 0/5",
+      "unlocked": false,
+      "reward": "Builder's Plaque"
+    },
+    {
+      "id": "achv_047",
+      "title": "Crown Defender",
+      "description": "Defend the crown 20 times in multiplayer mode.",
+      "condition": "Defenses completed: 0/20",
+      "unlocked": false,
+      "reward": "Defender's Shield"
+    },
+    {
+      "id": "achv_048",
+      "title": "Crown Innovator",
+      "description": "Submit 15 creative ideas for game features.",
+      "condition": "Ideas submitted: 0/15",
+      "unlocked": false,
+      "reward": "Innovator's Emblem"
+    },
+    {
+      "id": "achv_049",
+      "title": "Crown Strategist",
+      "description": "Win 20 matches using advanced strategies.",
+      "condition": "Matches won: 0/20",
+      "unlocked": false,
+      "reward": "Strategist's Trophy"
+    },
+    {
+      "id": "achv_050",
+      "title": "Crown Adventurer",
+      "description": "Complete 15 adventure quests.",
+      "condition": "Quests completed: 0/15",
+      "unlocked": false,
+      "reward": "Adventurer's Medal"
+    }
+  ]
+}
